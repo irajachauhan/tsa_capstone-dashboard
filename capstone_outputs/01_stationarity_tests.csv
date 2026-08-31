@@ -1,0 +1,6 @@
+Stock,ADF stat,ADF p,ADF stationary,KPSS stat,KPSS p,KPSS stationary,Conclusion
+HDFCBANK.NS,-1.8661,0.3481,False,4.1419,0.01,False,Non-stationary
+TCS.NS,-1.5803,0.4935,False,1.3466,0.01,False,Non-stationary
+SUNPHARMA.NS,-0.7795,0.8251,False,5.8238,0.01,False,Non-stationary
+HINDUNILVR.NS,-3.0544,0.0301,True,1.1478,0.01,False,Non-stationary
+MARUTI.NS,-1.047,0.7357,False,5.4822,0.01,False,Non-stationary
